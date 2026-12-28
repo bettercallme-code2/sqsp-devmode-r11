@@ -23,9 +23,6 @@
         {.end}
       </header>
 
-<squarespace:query var="r11q" query='{"collection":"578941336a4963bf14fdf00d"}'>
-<pre class="r11-q">R11Q {totalCount}|{.repeated section items}{title};{.end}</pre>
-</squarespace:query>
       <!-- cms content injection point -->
       <main class="content-container" role="main" data-content-field="main-content">
        {squarespace.main-content}
