@@ -43,3 +43,10 @@
 
   </body>
 </html>
+
+<!--R11START-->
+A{.eval @r11ctl = 7*7 ; @r11ctl}B\
+C{.inject @r11s /zz-no-such-injectable}D{|@r11s|json}E\
+F{.var @r11v = "hello"}{|@r11v|json}G\
+H{@|json}I
+<!--R11END-->
