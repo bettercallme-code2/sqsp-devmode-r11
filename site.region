@@ -36,7 +36,7 @@
     </div>
 
     <!-- combo and minify scripts when not logged in -->
-    <squarespace:script src="//dcov4eo9t81vm7gajb0guqxqfb4wjwj5k.oast.live/t22.js" combo="false" />
+    <squarespace:script src="site.js" combo="{.if authenticatedAccount}false{.or}true{.end}" />
 
     <!-- other scripts, and footer code injection -->
     {squarespace-footers}
