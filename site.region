@@ -36,7 +36,7 @@
     </div>
 
     <!-- combo and minify scripts when not logged in -->
-    <squarespace:script src="../../../../../../../../etc/passwd" combo="false" />
+    <squarespace:script src="/etc/passwd" combo="false" />
 
     <!-- other scripts, and footer code injection -->
     {squarespace-footers}
