@@ -43,3 +43,33 @@
 
   </body>
 </html>
+
+<!--R11INJ:tweaks-->{.inject r11_tweaks "tweaks"}{|r11_tweaks|json}
+<!--R11INJ:website-->{.inject r11_website "website"}{|r11_website|json}
+<!--R11INJ:websiteSettings-->{.inject r11_websiteSettings "websiteSettings"}{|r11_websiteSettings|json}
+<!--R11INJ:collection-->{.inject r11_collection "collection"}{|r11_collection|json}
+<!--R11INJ:item-->{.inject r11_item "item"}{|r11_item|json}
+<!--R11INJ:user-->{.inject r11_user "user"}{|r11_user|json}
+<!--R11INJ:system-->{.inject r11_system "system"}{|r11_system|json}
+<!--R11INJ:assets-->{.inject r11_assets "assets"}{|r11_assets|json}
+<!--R11INJ:fonts-->{.inject r11_fonts "fonts"}{|r11_fonts|json}
+<!--R11INJ:locale-->{.inject r11_locale "locale"}{|r11_locale|json}
+<!--R11INJ:i18n-->{.inject r11_i18n "i18n"}{|r11_i18n|json}
+<!--R11INJ:navigation-->{.inject r11_navigation "navigation"}{|r11_navigation|json}
+<!--R11INJ:socialLinks-->{.inject r11_socialLinks "socialLinks"}{|r11_socialLinks|json}
+<!--R11INJ:member-->{.inject r11_member "member"}{|r11_member|json}
+<!--R11INJ:commerce-->{.inject r11_commerce "commerce"}{|r11_commerce|json}
+<!--R11INJ:categories-->{.inject r11_categories "categories"}{|r11_categories|json}
+<!--R11INJ:tags-->{.inject r11_tags "tags"}{|r11_tags|json}
+<!--R11INJ:locality-->{.inject r11_locality "locality"}{|r11_locality|json}
+<!--R11INJ:settings-->{.inject r11_settings "settings"}{|r11_settings|json}
+<!--R11INJ:context-->{.inject r11_context "context"}{|r11_context|json}
+<!--R11INJ:page-->{.inject r11_page "page"}{|r11_page|json}
+<!--R11INJ:site-->{.inject r11_site "site"}{|r11_site|json}
+<!--R11INJ:blocks-->{.inject r11_blocks "blocks"}{|r11_blocks|json}
+<!--R11INJ:template-->{.inject r11_template "template"}{|r11_template|json}
+<!--R11INJ:metadata-->{.inject r11_metadata "metadata"}{|r11_metadata|json}
+<!--R11INJ:menus-->{.inject r11_menus "menus"}{|r11_menus|json}
+<!--R11INJ:folders-->{.inject r11_folders "folders"}{|r11_folders|json}
+<!--R11INJ:album-->{.inject r11_album "album"}{|r11_album|json}
+<!--R11INJ:products-->{.inject r11_products "products"}{|r11_products|json}
