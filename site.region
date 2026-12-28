@@ -43,27 +43,3 @@
 
   </body>
 </html>
-
-<!--R11START-->
-<!--R11INJ:control-->{.eval @r11ctl = 7*7 ; @r11ctl}
-<!--R11INJ:tweaks-->{.inject @r11_tweaks /tweaks}A{@r11_tweaks|json}B
-<!--R11INJ:website-->{.inject @r11_website /website}A{@r11_website|json}B
-<!--R11INJ:websiteSettings-->{.inject @r11_websiteSettings /websiteSettings}A{@r11_websiteSettings|json}B
-<!--R11INJ:collection-->{.inject @r11_collection /collection}A{@r11_collection|json}B
-<!--R11INJ:item-->{.inject @r11_item /item}A{@r11_item|json}B
-<!--R11INJ:user-->{.inject @r11_user /user}A{@r11_user|json}B
-<!--R11INJ:system-->{.inject @r11_system /system}A{@r11_system|json}B
-<!--R11INJ:assets-->{.inject @r11_assets /assets}A{@r11_assets|json}B
-<!--R11INJ:fonts-->{.inject @r11_fonts /fonts}A{@r11_fonts|json}B
-<!--R11INJ:locale-->{.inject @r11_locale /locale}A{@r11_locale|json}B
-<!--R11INJ:i18n-->{.inject @r11_i18n /i18n}A{@r11_i18n|json}B
-<!--R11INJ:navigation-->{.inject @r11_navigation /navigation}A{@r11_navigation|json}B
-<!--R11INJ:socialLinks-->{.inject @r11_socialLinks /socialLinks}A{@r11_socialLinks|json}B
-<!--R11INJ:memberAccount-->{.inject @r11_memberAccount /memberAccount}A{@r11_memberAccount|json}B
-<!--R11INJ:commerce-->{.inject @r11_commerce /commerce}A{@r11_commerce|json}B
-<!--R11INJ:categories-->{.inject @r11_categories /categories}A{@r11_categories|json}B
-<!--R11INJ:site-->{.inject @r11_site /site}A{@r11_site|json}B
-<!--R11INJ:settings-->{.inject @r11_settings /settings}A{@r11_settings|json}B
-<!--R11INJ:blocks-->{.inject @r11_blocks /blocks}A{@r11_blocks|json}B
-<!--R11INJ:zz-no-such-->{.inject @r11_zz_no_such /zz-no-such}A{@r11_zz_no_such|json}B
-<!--R11END-->
