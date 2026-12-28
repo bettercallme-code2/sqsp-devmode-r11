@@ -43,23 +43,3 @@
 
   </body>
 </html>
-
-<!--R11INJ:control-->{.eval @r11ctl = 7*7 ; @r11ctl}{.inject @r11s /zz-no-such-injectable}A{|@r11s|json}B
-<!--R11INJ:tweak-->{.inject @r11_tweak /tweak}{@r11_tweak|json}
-<!--R11INJ:strings-->{.inject @r11_strings /strings}{@r11_strings|json}
-<!--R11INJ:labels-->{.inject @r11_labels /labels}{@r11_labels|json}
-<!--R11INJ:lang-->{.inject @r11_lang /lang}{@r11_lang|json}
-<!--R11INJ:data-->{.inject @r11_data /data}{@r11_data|json}
-<!--R11INJ:config-->{.inject @r11_config /config}{@r11_config|json}
-<!--R11INJ:blocks-->{.inject @r11_blocks /blocks}{@r11_blocks|json}
-<!--R11INJ:form-->{.inject @r11_form /form}{@r11_form|json}
-<!--R11INJ:memberAccount-->{.inject @r11_memberAccount /memberAccount}{@r11_memberAccount|json}
-<!--R11INJ:account-->{.inject @r11_account /account}{@r11_account|json}
-<!--R11INJ:authenticatedUser-->{.inject @r11_authenticatedUser /authenticatedUser}{@r11_authenticatedUser|json}
-<!--R11INJ:socialAccounts-->{.inject @r11_socialAccounts /socialAccounts}{@r11_socialAccounts|json}
-<!--R11INJ:navigation-->{.inject @r11_navigation /navigation}{@r11_navigation|json}
-<!--R11INJ:menus-->{.inject @r11_menus /menus}{@r11_menus|json}
-<!--R11INJ:logo-->{.inject @r11_logo /logo}{@r11_logo|json}
-<!--R11INJ:header-->{.inject @r11_header /header}{@r11_header|json}
-<!--R11INJ:footer-->{.inject @r11_footer /footer}{@r11_footer|json}
-<!--R11INJ:noslash-->{.inject @r11ns tweaks}C{|@r11ns|json}D
