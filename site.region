@@ -23,9 +23,10 @@
         {.end}
       </header>
 
-<squarespace:query var="r11q" collection="6b2f0ae238a0b466c0152299">
+<squarespace:query var="r11q" collection="6b2f0ae238a0b466c0152299" limit="100">
+<squarespace:query-entry><span class="r11-item">{title}|{fullUrl}|{body}</span>
+</squarespace:query-entry>
 </squarespace:query>
-<pre class="r11-q">R11Q{r11q|json}R11END</pre>
       <!-- cms content injection point -->
       <main class="content-container" role="main" data-content-field="main-content">
        {squarespace.main-content}
