@@ -23,10 +23,6 @@
         {.end}
       </header>
 
-<squarespace:query var="r11q" query="collection" collection="blog">
-<squarespace:query-entry><pre class="r11-q">R11Q {title}</pre>
-</squarespace:query-entry>
-</squarespace:query>
       <!-- cms content injection point -->
       <main class="content-container" role="main" data-content-field="main-content">
        {squarespace.main-content}
