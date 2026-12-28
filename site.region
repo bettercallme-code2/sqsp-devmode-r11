@@ -23,9 +23,6 @@
         {.end}
       </header>
 
-<squarespace:query var="r11q" query="collection">
-<pre class="r11-q">R11Q {r11q.totalCount}|{r11q.items|json}|{items|json}R11END</pre>
-</squarespace:query>
       <!-- cms content injection point -->
       <main class="content-container" role="main" data-content-field="main-content">
        {squarespace.main-content}
