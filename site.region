@@ -43,14 +43,3 @@
 
   </body>
 </html>
-
-<!--R11INJ:tweaks-->{.inject @r11_tweaks /tweaks}{@r11_tweaks|json}
-<!--R11INJ:website-->{.inject @r11_website /website}{@r11_website|json}
-<!--R11INJ:websiteSettings-->{.inject @r11_websiteSettings /websiteSettings}{@r11_websiteSettings|json}
-<!--R11INJ:collection-->{.inject @r11_collection /collection}{@r11_collection|json}
-<!--R11INJ:item-->{.inject @r11_item /item}{@r11_item|json}
-<!--R11INJ:user-->{.inject @r11_user /user}{@r11_user|json}
-<!--R11INJ:system-->{.inject @r11_system /system}{@r11_system|json}
-<!--R11INJ:assets-->{.inject @r11_assets /assets}{@r11_assets|json}
-<!--R11INJ:fonts-->{.inject @r11_fonts /fonts}{@r11_fonts|json}
-<!--R11INJ:locale-->{.inject @r11_locale /locale}{@r11_locale|json}
