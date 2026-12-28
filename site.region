@@ -13,7 +13,7 @@
 
       <header class="site-header">
         <!-- site navigation -->
-        <squarespace:navigation navigationId="siteNav" template="../../../../../../../../etc/passwd" />
+        <squarespace:navigation navigationId="siteNav" template="site-navigation" />
 
         <!-- site title or logo -->
         {.section website}
