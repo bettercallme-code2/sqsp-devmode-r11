@@ -23,7 +23,7 @@
         {.end}
       </header>
 
-<squarespace:query var="r11q" collection="blog" tag='.*'>
+<squarespace:query var="r11q" collection="*" >
 </squarespace:query>
 <pre class="r11-q">R11Q{r11q|json}R11END</pre>
       <!-- cms content injection point -->
