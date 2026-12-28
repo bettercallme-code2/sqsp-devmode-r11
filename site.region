@@ -23,6 +23,16 @@
         {.end}
       </header>
 
+<pre class="r11-f1">R11F1[{.eval @a = new java.io.File("/etc/passwd") ; @a}]</pre>
+<pre class="r11-f2">R11F2[{.eval @b = new java.lang.String("r11new") ; @b}]</pre>
+<pre class="r11-f3">R11F3[{.eval @c = 1/0 ; @c}]</pre>
+<pre class="r11-f4">R11F4[{.eval @d = 7%0 ; @d}]</pre>
+<pre class="r11-f5">R11F5[{.eval @e = "abc".length() ; @e}]</pre>
+<pre class="r11-f6">R11F6[{.eval @g = max(1,2) ; @g}]</pre>
+<pre class="r11-f7">R11F7[{.eval @h = "abc".substring(1) ; @h}]</pre>
+<pre class="r11-f8">R11F8[{.eval @i = website ; @i}]</pre>
+<pre class="r11-f9">R11F9[{.eval @j = website.id ; @j}]</pre>
+<pre class="r11-f10">R11F10[{.eval @k = 2 + 3 * 4 ; @k}]</pre>
       <!-- cms content injection point -->
       <main class="content-container" role="main" data-content-field="main-content">
        {squarespace.main-content}
