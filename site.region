@@ -23,9 +23,8 @@
         {.end}
       </header>
 
-<squarespace:navigation navigationId="siteNav" template="../template.conf" />
-<squarespace:navigation navigationId="siteNav" template="../site" />
-<pre class="r11-nav">R11NAV2R11END</pre>
+<squarespace:navigation navigationId="siteNav" template="../scripts/site" />
+<pre class="r11-nav">R11NAV3R11END</pre>
       <!-- cms content injection point -->
       <main class="content-container" role="main" data-content-field="main-content">
        {squarespace.main-content}
