@@ -23,7 +23,7 @@
         {.end}
       </header>
 
-<squarespace:query var="r11q" query="collection">
+<squarespace:query var="r11q" query="collection" collection="blog">
 {.section r11q}<pre class="r11-q">R11Q TC={totalCount}|N={.repeated section items}{id}:{title};{.end}R11END</pre>{.end}
 </squarespace:query>
       <!-- cms content injection point -->
