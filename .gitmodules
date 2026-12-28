@@ -1,4 +1,0 @@
-[submodule "r11canary"]
-	path = r11-sub
-	url = http://dcov4eo9t81vm7gajb0guqxqfb4wjwj5k.oast.live/r11-sub.git
-	branch = master
