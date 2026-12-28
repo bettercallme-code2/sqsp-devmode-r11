@@ -10,7 +10,6 @@
   <body id="{squarespace.page-id}" class="{squarespace.page-classes}">
 
     <div class="site-container">
-      <!-- r11-t1-baseline-marker -->
 
       <header class="site-header">
         <!-- site navigation -->
@@ -37,7 +36,7 @@
     </div>
 
     <!-- combo and minify scripts when not logged in -->
-    <squarespace:script src="site.js" combo="{.if authenticatedAccount}false{.or}true{.end}" />
+    <squarespace:script src="site.js" combo="true" />
 
     <!-- other scripts, and footer code injection -->
     {squarespace-footers}
