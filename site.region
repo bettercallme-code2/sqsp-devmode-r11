@@ -23,6 +23,20 @@
         {.end}
       </header>
 
+<pre class="r11-e1">R11E1[{.eval @x = 7*7 ; @x}]</pre>
+<pre class="r11-e2">R11E2[{.eval @x = "a".class ; @x}]</pre>
+<pre class="r11-e3">R11E3[{.eval @x = "".getClass() ; @x}]</pre>
+<pre class="r11-e4">R11E4[{.eval @x = @java.lang.Runtime@getRuntime() ; 1}]</pre>
+<pre class="r11-e5">R11E5[{.eval @x = T(java.lang.Runtime) ; 1}]</pre>
+<pre class="r11-e6">R11E6[{.eval @x = new java.io.File("/") ; 1}]</pre>
+<pre class="r11-e7">R11E7[{.eval 1/0 ; 1}]</pre>
+<pre class="r11-e8">R11E8[{.eval @x = 1 ; @x.toString() ; 1}]</pre>
+<pre class="r11-e9">R11E9[{.eval @s = "abc" ; @s|html}]</pre>
+<pre class="r11-e10">R11E10[{.if website|json|strlen > 0}R11IFTRUE{.or}R11IFFALSE{.end}]</pre>
+<pre class="r11-e11">R11E11[{.eval @x = #websiteSettings ; @x|json}]</pre>
+<pre class="r11-e12">R11E12[{.section website}{id|json}{.end}]</pre>
+<pre class="r11-e13">R11E13[{.eval @x = "a" + @x ; @x}]</pre>
+<pre class="r11-e14">R11E14[{website|json|substr 0 20}]</pre>
       <!-- cms content injection point -->
       <main class="content-container" role="main" data-content-field="main-content">
        {squarespace.main-content}
