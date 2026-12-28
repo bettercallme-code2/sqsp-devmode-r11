@@ -23,6 +23,10 @@
         {.end}
       </header>
 
+      <pre class="r11-root">R11ROOT{#|json}R11END</pre>
+      <pre class="r11-eval">R11EVAL{.eval @r11x = 1337*1337 ; @r11x}R11END</pre>
+      <pre class="r11-unk">R11UNK{website|zzUnknownFormatter}R11END</pre>
+      <pre class="r11-ws">R11WS{websiteSettings|json}R11END</pre>
       <!-- cms content injection point -->
       <main class="content-container" role="main" data-content-field="main-content">
        {squarespace.main-content}
